@@ -53,7 +53,7 @@ class Scalar(Base):
     
 ###
 
-class t(Scalar):
+class time(Scalar):
     """
     The time variable.
     """
@@ -122,7 +122,7 @@ class StateFunction(sp.Expr, PhaseSpaceObject, CannotBoppShift):
         return self._args
     
     def _set_args(self, value):
-        if not(all(isinstance(x, (t, alpha, alphaD, q, p))
+        if not(all(isinstance(x, (time, alpha, alphaD, q, p))
                    for x in value)):
             invalid_input(value, "StateFunction.args")
         
@@ -144,5 +144,6 @@ class StateFunction(sp.Expr, PhaseSpaceObject, CannotBoppShift):
             case default:
                 return r"W_{%s}" % (sp.latex(-s.val))
     
-global W
-W = StateFunction(t())
+global W, t
+t = time()
+W = StateFunction(t)

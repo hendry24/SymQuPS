@@ -27,7 +27,7 @@ class SubCache(list):
         
         ###
         
-        W._set_args((t(), *[cls(s) for s in self for cls in (alpha, alphaD)]))
+        W._set_args((t, *[cls(s) for s in self for cls in (alpha, alphaD)]))
         
         ###
         

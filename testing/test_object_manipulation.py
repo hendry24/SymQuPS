@@ -206,7 +206,7 @@ def test_derivative():
     f = sp.Function("f")(a,ad)
     F = sp.Function("F")(aOp, adOp)
     X = sp.Function("X")(a, ad, aOp, adOp, x)
-    tt = t()
+    tt = t
     
     assert isinstance(Derivative(f, a), sp.Derivative)
     

@@ -15,7 +15,7 @@ del apply_patches
 
 ###
 
-from .objects.scalars import q, p, alpha, alphaD, W
+from .objects.scalars import q, p, alpha, alphaD, W, t
 from .objects.operators import (qOp, pOp, createOp, annihilateOp, rho)
 
 from .bopp import HilbertSpaceBoppSuperoperator, PhaseSpaceBoppOperator

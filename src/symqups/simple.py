@@ -6,7 +6,7 @@ from . import s, hbar, zeta
 
 ###
 
-from .objects.scalars import q, p, alpha, alphaD, W
+from .objects.scalars import q, p, alpha, alphaD, W, t
 q = q()
 p = p()
 a = alpha()

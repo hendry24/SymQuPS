@@ -196,7 +196,7 @@ class _StarTemplate(sp.Expr, CannotBoppShift, Defined):
         for k, arg in enumerate(args):
             try:
                 if arg.has(qpType):
-                    arg = qp2alpha(arg)
+                    arg = qp2alpha(arg).expand()
                 out = _star_base(out, arg, hatted).doit().expand()
                 # NOTE: .doit().expand() MUST be called here so that the current output
                 # is put in a form familiar to _star_base.

@@ -26,7 +26,7 @@ class TestObjectInstantiation:
             assert dill.loads(dill.dumps(obj)) == obj
         
         for base, obj in zip(["t", "q", "p"], 
-                             [t(), q(), p()]):
+                             [t, q(), p()]):
             assert isinstance(obj, Scalar)
             assert base in sp.latex(obj)
             assert obj.is_Atom
@@ -44,7 +44,7 @@ class TestObjectInstantiation:
     def test_W(self):
         
         sub_cache.clear()
-        check_vars = [t()]
+        check_vars = [t]
         for sub in [1,2,3]:
             check_vars.extend([alpha(sub), alphaD(sub)])
             q(sub), p(sub)

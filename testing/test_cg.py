@@ -88,7 +88,7 @@ def test_CGTransform():
     assert CGTransform(HattedStar(F,G)) == CGTransform(F)*CGTransform(G)
     
     # Derivative
-    assert CGTransform(Derivative(rho, t())) == Derivative(W, t())
+    assert CGTransform(Derivative(rho, t)) == Derivative(W, t)
     
     # Commutator
     A = CGTransform(Commutator(ad*a, rho)).doit().expand()
@@ -161,10 +161,10 @@ def test_iCGTransform():
     # Derivative
     assert iCGTransform(Derivative(W, a)) == Commutator(rho, createOp())
     assert iCGTransform(Derivative(W, ad)) == Commutator(annihilateOp(), rho)
-    assert iCGTransform(Derivative(W, t())).doit() == Derivative(rho, t())
+    assert iCGTransform(Derivative(W, t)).doit() == Derivative(rho, t)
     
     # Power
-    assert isinstance(iCGTransform(Derivative(W,t())**2), iCGTransform)
+    assert isinstance(iCGTransform(Derivative(W,t)**2), iCGTransform)
     assert isinstance(iCGTransform(W**2), iCGTransform)
     assert not isinstance(iCGTransform(a**2), iCGTransform)
     

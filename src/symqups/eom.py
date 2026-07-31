@@ -90,7 +90,7 @@ class LindbladMasterEquation(sp.Equality):
                 nondiagonal dissipator. 
         
         """
-        lhs = Derivative(rho, t())
+        lhs = Derivative(rho, t)
         
         dissip_lst = []
         for dissip in dissipators:
