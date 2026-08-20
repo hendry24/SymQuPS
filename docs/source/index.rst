@@ -85,15 +85,14 @@ is a BibTeX entry you can copy:
 
 .. code-block:: bibtex
 
-   @article{Lim_2026_SymQuPS,
-     author  = {Lim, Hendry M. and 
-                Dwiputra, Donny and
-                Ukhtary, Shoufie M. and
-                Nugraha, Ahmad R. T.},
-     title   = {SymQuPS: Symbolic Quantum Phase Space Algebra in Python},
-     journal = {arXiv},
-     year    = {tbd},
-     doi     = {tbd}
+   @misc{lim2026symqups,
+         title={SymQuPS: Symbolic Quantum Phase Space Algebra in Python}, 
+         author={Hendry M. Lim and Donny Dwiputra and Ahmad R. T. Nugraha},
+         year={2026},
+         eprint={2608.14263},
+         archivePrefix={arXiv},
+         primaryClass={quant-ph},
+         url={https://arxiv.org/abs/2608.14263}, 
    }
 
 .. toctree::
